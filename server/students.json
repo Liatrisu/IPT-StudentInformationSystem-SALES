@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "firstName": "Lizar",
+    "lastName": "Tail",
+    "middleName": "D",
+    "course": "BSIT",
+    "year": "3",
+    "image": "/uploads/1776070135596.gif"
+  },
+  {
+    "id": "2",
+    "firstName": "Leez",
+    "lastName": "Ard",
+    "middleName": "",
+    "course": "BSCE",
+    "year": "1",
+    "image": "/uploads/1776070506449.gif"
+  },
+  {
+    "id": "3",
+    "firstName": "Boo",
+    "lastName": "Kee",
+    "middleName": "Ty",
+    "course": "BSCE",
+    "year": "3",
+    "image": "/uploads/1776075076405.gif"
+  },
+  {
+    "id": "4",
+    "firstName": "Justin",
+    "lastName": "Vrr",
+    "middleName": "Bee",
+    "course": "BSCE",
+    "year": "2",
+    "image": "/uploads/1776075181471.gif"
+  },
+  {
+    "id": "5",
+    "firstName": "Kuma",
+    "lastName": "Chan",
+    "middleName": "",
+    "course": "BSECE",
+    "year": "5",
+    "image": "/uploads/1776075254573.gif"
+  },
+  {
+    "id": "6",
+    "firstName": "Boo",
+    "lastName": "Taurus",
+    "middleName": "Rat",
+    "course": "BSARCHI",
+    "year": "5",
+    "image": "/uploads/1777279826648.gif"
+  },
+  {
+    "id": "7",
+    "firstName": "b",
+    "lastName": "b",
+    "middleName": "b",
+    "course": "BSGE",
+    "year": "1",
+    "image": null
+  },
+  {
+    "id": "8",
+    "firstName": "a",
+    "lastName": "a",
+    "middleName": "a",
+    "course": "BSGE",
+    "year": "1",
+    "image": null
+  }
+]

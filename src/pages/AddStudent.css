@@ -1,0 +1,78 @@
+.students-page {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.page-label {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.page-title {
+  font-size: 26px;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+.students-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+
+.student-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 0; 
+}
+
+.student-form input {
+  padding: 12px;
+  border: 1px solid #ccd1d9;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.add-btn {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #2980b9;
+}
+
+.student-result {
+  flex: 1;
+  min-width: 250px;
+  margin-top: 0;
+  padding: 15px;
+  border: 1px solid #e1e1e1;
+  border-radius: 6px;
+  background-color: #b8b0b0;
+  text-align: left;
+}
+
+
+@media (max-width: 768px) {
+  .students-layout {
+    flex-direction: column;
+  }
+
+  .student-result {
+    margin-top: 20px;
+    background-color: #c0c0c0;
+    border-radius: 6px;
+  }
+}

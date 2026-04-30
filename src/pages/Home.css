@@ -1,0 +1,31 @@
+/* Home.css */
+
+.home {
+  height: 100vh; /* Full viewport height */
+  width: 100%;   /* Full width */
+  background-image: url("../assets/anime.gif"); /* Adjust path if needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertical center */
+  align-items: flex-start; /* Align content to the left */
+
+  color: rgb(0, 0, 0); /* Text color */
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  margin: 0;
+  padding: 0 40px; /* More left padding to separate from edge */
+  box-sizing: border-box;
+}
+
+.home h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.home p {
+  margin-top: 10px;
+  font-size: 20px;
+}
